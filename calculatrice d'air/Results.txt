@@ -1,0 +1,4 @@
+Ici seront ecrit les resultats des calculs
+triangle_isosel: 10.00 cm²
+carre: 25.00 cm²
+triangle_isosel: 15.0
